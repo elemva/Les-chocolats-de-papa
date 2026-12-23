@@ -25,11 +25,20 @@ header h1{font-size:clamp(36px,8vw,52px)}
 header p{margin:8px 0 20px;max-width:34em;color:#e4d3c5}
 header p b{color:var(--gold);font-weight:600}
 .hero{display:block;width:100%;height:clamp(170px,36vh,360px);object-fit:cover;border-radius:14px 14px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 20px}
+.info div{background:rgba(255,255,255,.08);border-radius:12px;padding:10px 12px}
+.info b{display:block;font:600 clamp(19px,5vw,26px)/1.1 Fraunces,Georgia,serif;color:var(--gold)}
+.info span{font-size:13px;color:#e4d3c5;line-height:1.25;display:block;margin-bottom:4px}
 </style>
 <header>
   <div class="wrap">
     <h1>Chocolats maison</h1>
     <p>Repérez votre chocolat grâce à son <b>décor</b>, et découvrez ce qu'il cache.</p>
+    <div class="info">
+      <div><span>Conservation</span><b>18 °C</b></div>
+      <div><span>Ganaches avant le</span><b>05/01/2027</b></div>
+      <div><span>Pralinés avant le</span><b>20/02/2027</b></div>
+    </div>
     <img class="hero" id="hero" alt="Le plateau de chocolats : pralinés, ganaches et cabosses aux décors variés">
   </div>
 </header>
@@ -66,19 +75,6 @@ main{padding:22px 0 40px}
   <div class="grid" id="grid"></div>
 </main>
 
-<style>
-footer{background:var(--choc);color:#f0e4d9;padding:26px 0 34px}
-footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px}
-footer b{display:block;font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;color:var(--gold);line-height:1.1}
-footer span{font-size:14px;color:#d8c6b8}
-</style>
-<footer>
-  <div class="wrap">
-    <div><b>18 °C</b><span>Température de conservation</span></div>
-    <div><b>05/01/2027</b><span>Ganaches : à déguster avant cette date</span></div>
-    <div><b>20/02/2027</b><span>Pralinés : à déguster avant cette date</span></div>
-  </div>
-</footer>
 
 <script>
 {
